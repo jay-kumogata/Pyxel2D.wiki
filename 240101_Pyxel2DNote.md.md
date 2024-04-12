@@ -84,7 +84,7 @@ Pyxelの場合，矩形を回転させることができません．まじめに
 経過時間とスコアを表示するようにしました．
 色々と追加して，ゲームとして成立するようになりました．
 
-<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg03.gif" width=320>
+<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg03.gif" width=240>
 
 ### 2024-04-03
 
@@ -115,7 +115,7 @@ Pyxelの場合，矩形を回転させることができません．まじめに
 レトロな色調に変更しています．
 球を発射して，すべての杭に当たるまでの時間を競うゲームです．
 
-<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg02.gif" width=320>
+<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg02.gif" width=240>
 
 ### 2024-04-12
 
