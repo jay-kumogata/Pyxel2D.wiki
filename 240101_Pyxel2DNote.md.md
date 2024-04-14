@@ -121,6 +121,6 @@ Pyxelの場合，矩形を回転させることができません．まじめに
 
 以下に対応しました．
 
-- 物理エンジンPyxel2Dのリポジトリを分離しました
+- 物理エンジンPyxel2Dの[リポジトリ](https://github.com/jay-kumogata/Pyxel2D)を分離しました
 
 以上
