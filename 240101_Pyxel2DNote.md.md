@@ -84,8 +84,6 @@ Pyxelの場合，矩形を回転させることができません．まじめに
 経過時間とスコアを表示するようにしました．
 色々と追加して，ゲームとして成立するようになりました．
 
-<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg03.gif" width=240>
-
 ### 2024-04-03
 
 以下に対応しました．
@@ -122,5 +120,14 @@ Pyxelの場合，矩形を回転させることができません．まじめに
 以下に対応しました．
 
 - 物理エンジンPyxel2Dの[リポジトリ](https://github.com/jay-kumogata/Pyxel2D)を分離しました
+
+### 2024-04-14
+
+「JavaScriptで簡易物理エンジンを実装する」という書籍に紹介されている杭当てゲームもPythonに移植してみました．
+レトロな色調に変更しています．
+球を発射して，すべての杭に当たるまでの時間を競うゲームです．
+[ソースリスト](https://github.com/jay-kumogata/Pyxel2D)📁も，公開しました．
+
+<img src="https://github.com/jay-kumogata/Pyxel2D/blob/main/screenshots/Peg03.gif" width=240>
 
 以上
